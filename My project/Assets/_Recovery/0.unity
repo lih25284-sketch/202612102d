@@ -860,6 +860,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1512398683}
   - component: {fileID: 1512398684}
+  - component: {fileID: 1512398685}
   m_Layer: 0
   m_Name: weaponslot
   m_TagString: Untagged
@@ -895,12 +896,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f645c63a61bc7f84c8db37735437d741, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponSlot
-  projectileTemplate: {fileID: 6501626991068639201, guid: 9d13e7b189ddb6b4cb11a8c082bccdfe, type: 3}
-  firePoint: {fileID: 1512398683}
-  projectileSpeed: 10
-  attackRange: 10
-  enemyTag: Enemy
-  attackInterval: 0.5
+--- !u!114 &1512398685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1512398682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79c865d83ebbb8f459ca18d3a433de66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponSlotController
+  radius: 1.5
+  startAngle: 90
+  clockwise: 1
+  rotateSlotsOutward: 1
 --- !u!1 &1629759961
 GameObject:
   m_ObjectHideFlags: 0
@@ -1347,7 +1358,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecae0f553a28a2e45862d58b0344ba92, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  moveSpeed: 5
 --- !u!1001 &2588620827802800029
 PrefabInstance:
   m_ObjectHideFlags: 0
